@@ -1,0 +1,135 @@
+.dg-container {
+    max-width: 700px;
+    min-height: 750px;
+    margin: 20px auto;
+    padding: 12px;
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+
+.td {
+    background-color: #fde98f;
+    border: 2px dashed rgb(221, 181, 0);
+    width: fit-content;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 15px;
+    font-weight: 600;
+    color: #000000;
+    letter-spacing: -0.02em;
+
+
+}
+
+/* Card */
+.dg-card {
+    background: #fff;
+    border: 1px solid rgba(17, 24, 39, 0.10);
+    border-radius: 16px;
+    padding: 14px;
+    margin: 16px 0;
+    box-shadow: 0 10px 24px rgba(17, 24, 39, 0.05);
+    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+
+.dg-card:hover {
+    transform: translateY(-1px);
+    border-color: rgba(59, 130, 246, 0.25);
+    box-shadow: 0 14px 34px rgba(17, 24, 39, 0.08);
+}
+
+/* Layout */
+.dg-row {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+/* Thumb */
+.dg-thumb {
+    width: 86px;
+    height: 86px;
+    border-radius: 14px;
+    overflow: hidden;
+    flex: 0 0 auto;
+    background: linear-gradient(135deg, #f3f4f6, #eef2ff);
+    border: 1px solid rgba(17, 24, 39, 0.08);
+}
+
+.dg-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Info */
+.dg-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.dg-title {
+    font-weight: 850;
+    color: #111827;
+    margin-bottom: 6px;
+
+    /* cắt 2 dòng cho gọn */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.dg-meta {
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+
+/* Nút */
+.dg-info .btn {
+    border-radius: 12px;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: .01em;
+    background-color: rgb(243, 178, 93);
+    text-decoration: none;
+    color: #030303;
+}
+
+.dg-info .btn:hover {
+    transform: translateY(-1px);
+}
+
+/* Alerts (nếu bạn dùng bootstrap alert vẫn ok) */
+.dg-container .alert {
+    border-radius: 14px;
+    border: 1px solid rgba(17, 24, 39, 0.08);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .dg-card {
+        padding: 12px;
+    }
+
+    .dg-row {
+        gap: 12px;
+    }
+
+    .dg-thumb {
+        width: 76px;
+        height: 76px;
+        border-radius: 12px;
+    }
+
+    .dg-meta {
+        font-size: 0.9rem;
+    }
+
+    .dg-info .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

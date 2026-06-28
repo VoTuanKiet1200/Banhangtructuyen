@@ -1,0 +1,387 @@
+.user-management {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+
+.user-header-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.user-page-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111827;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.user-page-title i {
+    font-size: 22px;
+    color: #2563eb;
+}
+
+.user-page-subtitle {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.user-header-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-stat-pill {
+    min-width: 120px;
+    padding: 6px 10px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.user-stat-pill .label {
+    font-size: 11px;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.user-stat-pill .value {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+}
+
+.user-stat-pill .value1 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111827;
+}
+
+
+.user-stat-pill.muted {
+    background: #ffffff;
+}
+
+
+.user-table-card {
+    padding-top: 14px;
+}
+
+.user-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.search-input-wrap {
+    position: relative;
+    min-width: 260px;
+    max-width: 320px;
+    width: 100%;
+}
+
+.search-input-wrap i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.search-input {
+    width: 100%;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    padding: 0 12px 0 32px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    background: #ffffff;
+}
+
+.search-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.4);
+}
+
+.search-button {
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(90deg, #2563eb, #4f46e5);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-button:hover {
+    opacity: 0.9;
+}
+
+.search-clear {
+    font-size: 12px;
+    color: #6b7280;
+    text-decoration: underline;
+}
+
+
+.pagination-formtop {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.pagination-formtop .trang {
+    margin-right: 2px;
+}
+
+.page-input {
+    width: 72px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    padding: 0 8px;
+    font-size: 13px;
+    outline: none;
+}
+
+.btn-page-go {
+    height: 32px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: none;
+    background: #e5e7eb;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn-page-go:hover {
+    background: #d1d5db;
+}
+
+
+.user-table-wrap {
+    margin-top: 6px;
+}
+
+
+.user-table td {
+    vertical-align: middle;
+}
+
+
+.user-info-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.avatar-placeholder {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.user-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.user-username {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+.role-form {
+    display: inline-block;
+}
+
+.user-role-select {
+    min-width: 110px;
+    font-size: 13px;
+}
+
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+}
+
+.status-badge i {
+    font-size: 13px;
+}
+
+.status-active {
+    background: rgba(22, 163, 74, 0.08);
+    color: #15803d;
+    border-color: rgba(34, 197, 94, 0.5);
+}
+
+.status-inactive {
+    background: rgba(220, 38, 38, 0.06);
+    color: #b91c1c;
+    border-color: rgba(248, 113, 113, 0.6);
+}
+
+
+.time-text {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+.toggle-form {
+    display: inline-block;
+}
+
+.btn-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 32px;
+    border-radius: 999px;
+    border: none;
+    padding: 0 12px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.btn-status i {
+    font-size: 14px;
+}
+
+.btn-disable {
+    background: rgba(220, 38, 38, 0.08);
+    color: #b91c1c;
+}
+
+.btn-disable:hover {
+    background: rgba(220, 38, 38, 0.16);
+}
+
+.btn-enable {
+    background: rgba(22, 163, 74, 0.09);
+    color: #15803d;
+}
+
+.btn-enable:hover {
+    background: rgba(22, 163, 74, 0.18);
+}
+
+.muted-text {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+
+.pagination-wrapper {
+    margin-top: 14px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.pagination {
+    margin-bottom: 0;
+}
+
+.page-item .page-link {
+    font-size: 13px;
+    border-radius: 999px !important;
+    margin: 0 2px;
+}
+
+
+@media (max-width: 992px) {
+    .user-header-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .user-header-right {
+        align-self: stretch;
+    }
+}
+
+@media (max-width: 768px) {
+    .user-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .search-input-wrap {
+        max-width: none;
+    }
+
+    .pagination-formtop {
+        align-self: flex-end;
+    }
+
+    .user-page-title {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 576px) {
+    .pagination-formtop {
+        align-self: stretch;
+        justify-content: flex-start;
+    }
+
+    .user-header-right {
+        flex-wrap: wrap;
+    }
+}

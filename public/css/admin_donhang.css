@@ -1,0 +1,313 @@
+.adord-page {
+    padding: 10px;
+}
+
+.adord-card {
+    padding: 16px;
+    border-radius: 14px;
+}
+
+.adord-head {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.adord-title {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.adord-sub {
+    margin: 4px 0 0;
+    color: #6b7280;
+}
+
+.adord-filter {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.adord-input,
+.adord-select {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 10px 12px;
+    outline: none;
+    background: #fff;
+}
+
+.adord-input {
+    min-width: 220px;
+}
+
+.adord-select {
+    min-width: 170px;
+}
+
+.adord-input:focus,
+.adord-select:focus {
+    border-color: #111;
+}
+
+.adord-btn {
+    border-radius: 20px;
+    padding: 5px 15px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.adord-btn-mini {
+    border-radius: 25px;
+    padding: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c5d4f0;
+    font-size: 12px !important;
+    font-weight: 600;
+}
+
+.adord-btn-mini:hover {
+    background-color: #6280a7;
+}
+
+.adord-btn-mini i {
+    margin-right: 4px;
+}
+
+.adord-btn-dark {
+    background: #111;
+    color: #fff;
+}
+
+.adord-btn-light {
+    background: #fff;
+    color: #111;
+}
+
+.adord-btn-mini {
+    padding: 8px 10px;
+    font-size: 13px;
+}
+
+.adord-empty {
+    padding: 16px;
+    color: #6b7280;
+    text-align: center;
+}
+
+.adord-table-wrap {
+    overflow: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+}
+
+.adord-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.adord-table th {
+    background: #f3f4f6;
+    text-align: left;
+    padding: 12px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.adord-table td {
+    border-top: 1px solid #eee;
+    padding: 12px;
+    vertical-align: top;
+}
+
+.right {
+    text-align: right;
+}
+
+.pay-method {
+    font-size: 12px;
+    color: #000000;
+    margin-bottom: 6px;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+.pay-status-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    border: 1px solid #e5e7eb;
+    white-space: nowrap;
+    background: #fff;
+    color: #111 !important;
+}
+
+.badge.tt-cho_thanh_toan {
+    border-color: #fde68a;
+    background: #fffbeb;
+    color: #92400e !important;
+}
+
+.badge.tt-da_thanh_toan {
+    border-color: #bbf7d0;
+    background: #f0fdf4;
+    color: #15803d !important;
+}
+
+.badge.tt-that_bai {
+    border-color: #fecaca;
+    background: #fff1f2;
+    color: #be123c !important;
+}
+
+.badge.tt-cho_hoan_tien {
+    border-color: #fbcfe8;
+    background: #fdf2f8;
+    color: #be185d !important;
+}
+
+.badge.tt-da_hoan_tien {
+    border-color: #a7f3d0;
+    background: #ecfdf5;
+    color: #047857 !important;
+}
+
+.badge.tt-tu_choi_hoan {
+    border-color: #d1d5db;
+    background: #f9fafb;
+    color: #4b5563 !important;
+}
+
+.adord-kh b {
+    font-weight: 600;
+}
+
+.badge {
+    display: inline-flex;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #e5e7eb;
+    color: #111 !important;
+    background: #fff;
+}
+
+.badge.st-cho_xac_nhan {
+    border-color: #fde68a;
+    background: #fffbeb;
+    color: #92400e !important;
+}
+
+.badge.st-da_xac_nhan {
+    border-color: #c7d2fe;
+    background: #eef2ff;
+    color: #3730a3 !important;
+}
+
+.badge.st-cho_lay_hang {
+    border-color: #fcd34d;
+    background: #fef3c7;
+    color: #92400e !important;
+}
+
+.badge.st-dang_giao {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #1d4ed8 !important;
+}
+
+.badge.st-hoan_thanh {
+    border-color: #bbf7d0;
+    background: #f0fdf4;
+    color: #15803d !important;
+}
+
+.badge.st-huy {
+    border-color: #fecaca;
+    background: #fff1f2;
+    color: #be123c !important;
+}
+
+.adord-paging {
+    margin-top: 12px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.adord-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.adord-box {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 12px;
+    background: #fff;
+}
+
+.adord-box-title {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.adord-status-form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.pagination-wrapper {
+    margin-top: 14px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.pagination {
+    margin-bottom: 0;
+}
+
+.page-item .page-link {
+    font-size: 12px;
+    border-radius: 999px !important;
+    margin: 0 2px;
+}
+
+
+@media (max-width: 1100px) {
+    .adord-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adord-input {
+        min-width: 160px;
+    }
+}

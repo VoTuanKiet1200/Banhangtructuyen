@@ -1,0 +1,549 @@
+/* =========================
+   POST DETAIL (FB STYLE)
+   ========================= */
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.page-wrapper {
+    height: 85vh;
+    width: 100%;
+    padding: 0;
+    background: #000;
+    display: flex;
+    justify-content: center;
+}
+
+.post-detail-wrapper {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    display: flex;
+    gap: 0;
+}
+
+
+.post-left {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    background: #000;
+    display: flex;
+}
+
+.post-left .post-box {
+    background: transparent !important;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-gallerybvct {
+    width: 92%;
+    height: 92%;
+    padding: 12px;
+    display: grid;
+    gap: 5px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.image-gallerybvct .image-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.image-gallerybvct img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.image-gallerybvct.count-1 {
+    grid-template-columns: 1fr;
+}
+
+.image-gallerybvct.count-1 .image-item {
+    height: 100%;
+}
+
+.image-gallerybvct.count-1 img {
+    object-fit: contain;
+    background: #000;
+}
+
+.image-gallerybvct.count-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.image-gallerybvct.count-2 .image-item {
+    height: 100%;
+}
+
+.image-gallerybvct.count-3 {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.image-gallerybvct.count-3 .image-item:nth-child(1) {
+    grid-row: 1 / span 2;
+}
+
+.image-gallerybvct.count-4 {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 1fr;
+}
+
+.image-gallerybvct.count-5plus {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 1fr;
+}
+
+
+.image-gallerybvct .overlay,
+.image-gallerybvct .more-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, .45);
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+/* video trái */
+.video-wrapper {
+    width: 100%;
+    height: 100%;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-wrapper .auto-play-video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: #000;
+}
+
+/* =========================
+   RIGHT: PANEL TRẮNG
+   ========================= */
+.post-right {
+    width: 420px;
+    max-width: 420px;
+    height: 100%;
+    background: #fff;
+    border-left: 1px solid rgba(255, 255, 255, .08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* box phải bỏ bóng/bo */
+.post-right .post-box {
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #fff !important;
+}
+
+/* header giống fb */
+.post-right .post-header {
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.post-right .avatar-bv {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #e4e6eb;
+}
+
+.post-right .post-header strong {
+    font-size: 15px;
+    font-weight: 600;
+    color: #050505;
+}
+
+.post-right .ngay-tao {
+    margin-left: auto;
+    font-size: 12px;
+    color: #65676b;
+}
+
+/* nội dung */
+.post-right .noi-dung-bv {
+    margin: 0;
+    padding: 10px 14px 12px;
+    font-size: 14px;
+    line-height: 1.35;
+    color: #050505;
+}
+
+/* reactions / actions (nếu like.css đang làm to) */
+.post-right .reaction-summary {
+    padding: 6px 14px 0;
+    margin: 0;
+}
+
+.post-right .post-actions {
+    padding: 6px 8px 8px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    gap: 6px;
+}
+
+.post-right .post-actions button {
+    flex: 1;
+    height: 36px;
+    border-radius: 8px;
+    background: transparent;
+}
+
+.post-right .post-actions button:hover {
+    background: #f0f2f5;
+}
+
+/* =========================
+   COMMENTS (scroll + input đáy)
+   ========================= */
+.comments-section {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.comments-section h4 {
+    display: none;
+}
+
+/* giống FB */
+
+.overlay-content {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+/* list scroll */
+#comments-area.ds-binh-luan,
+.ds-binh-luan {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 14px;
+}
+
+/* empty */
+.ds-binh-luan>p {
+    text-align: center;
+    color: #65676b;
+    margin: 28px 0 0;
+}
+
+/* comment item */
+.comment-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.comment-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-content {
+    background: #f0f2f5;
+    padding: 10px 12px;
+    border-radius: 18px;
+    max-width: 320px;
+    color: #050505;
+}
+
+.comment-content small {
+    display: block;
+    color: #65676b;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.imagebl {
+    max-width: 180px;
+    max-height: 180px;
+    border-radius: 10px;
+    margin-top: 6px;
+}
+
+/* form dính đáy */
+.form-binh-luan {
+    padding: 12px;
+    border-top: 1px solid #eee;
+    background: #fff;
+}
+
+.preview-box {
+    margin-bottom: 8px;
+
+    position: relative;
+    display: inline-block;
+    overflow: visible;
+}
+
+.preview-img {
+    width: 76px;
+    height: 76px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    display: block;
+}
+
+#xoaAnhBinhLuan {
+    position: absolute;
+    top: -12px;
+    left: 60px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #e41e3f;
+    cursor: pointer;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: medium;
+}
+
+.comment-input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f0f2f5;
+    border-radius: 999px;
+    padding: 8px 10px;
+    border: none;
+}
+
+.add-image-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #1877f2;
+    background: #fff;
+    border: 1px solid #e4e6eb;
+}
+
+.add-image-btn:hover {
+    background: #f0f2f5;
+}
+
+#noiDungBinhLuan {
+    width: 85%;
+    border: none;
+    outline: none;
+    background: transparent;
+    resize: none;
+    font-size: 14px;
+    line-height: 1.3;
+    min-height: 22px;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.gui_bl {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: none;
+    background: rgb(0, 0, 0);
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gui_bl:hover {
+    background: rgba(24, 119, 242, .12);
+}
+
+.delete-comment-btn {
+    border: none;
+    background: #d45757;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background .15s ease, border-color .15s ease, transform .05s ease;
+}
+
+.delete-comment-btn:hover {
+    background: #aa4e4e;
+    border-color: #c5cbd3;
+}
+
+.comment-btn {
+    pointer-events: none;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   DARK MODE
+   ========================= */
+.dark-mode .page-wrapper {
+    background: #000;
+}
+
+.dark-mode .post-right {
+    background: #242526;
+    border-left: 1px solid rgba(255, 255, 255, .06);
+}
+
+.dark-mode .post-right .post-box {
+    background: #242526 !important;
+}
+
+.dark-mode .post-right .post-header {
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.dark-mode .post-right .post-header strong,
+.dark-mode .post-right .noi-dung-bv {
+    color: #e4e6eb;
+}
+
+.dark-mode .post-right .ngay-tao,
+.dark-mode .comment-content small,
+.dark-mode .ds-binh-luan>p {
+    color: #b0b3b8;
+}
+
+.dark-mode .comment-content {
+    background: #3a3b3c;
+    color: #e4e6eb;
+}
+
+.dark-mode .form-binh-luan {
+    background: #242526;
+    border-top: 1px solid rgba(255, 255, 255, .08);
+}
+
+.dark-mode .comment-input-area {
+    background: #3a3b3c;
+}
+
+.dark-mode .add-image-btn {
+    background: #242526;
+    border: 1px solid rgba(255, 255, 255, .12);
+}
+
+.dark-mode .post-actions {
+    border-top: 1px solid rgba(255, 255, 255, .08);
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.dark-mode .post-actions button:hover {
+    background: rgba(255, 255, 255, .06);
+}
+
+.noi-dung-bv {
+    white-space: pre-line;
+    word-break: break-word;
+}
+
+.post-right .xem-them-btn {
+    display: block;
+    text-align: right;
+    margin: 0;
+    /* bỏ margin-left cũ */
+    padding: 0 14px 6px;
+    /* 14px cho khớp padding của nội dung */
+    font-weight: 300;
+    color: #607dad;
+    cursor: pointer;
+}
+
+.post-right .xem-them-btn:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 992px) {
+
+    html,
+    body {
+        overflow: auto;
+    }
+
+    .page-wrapper {
+        height: auto;
+    }
+
+    .post-detail-wrapper {
+        flex-direction: column;
+    }
+
+    .post-right {
+        width: 100%;
+        max-width: none;
+        height: auto;
+    }
+
+    .post-left .post-box {
+        height: 60vh;
+    }
+
+    .image-gallerybvct.count-1 .image-item {
+        height: 60vh;
+    }
+}

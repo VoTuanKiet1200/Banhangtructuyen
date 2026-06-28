@@ -1,0 +1,242 @@
+/* ===== Trang create (đánh giá 1 sản phẩm) - đẹp hơn ===== */
+:root {
+    --dg-primary: #2563eb;
+    --dg-primary2: #1d4ed8;
+    --dg-text: #111827;
+    --dg-muted: #6b7280;
+    --dg-border: rgba(17, 24, 39, .10);
+    --dg-border2: rgba(17, 24, 39, .14);
+    --dg-surface: #ffffff;
+    --dg-bg: #f6f7fb;
+    --dg-shadow: 0 14px 34px rgba(17, 24, 39, .08);
+    --dg-shadow2: 0 10px 22px rgba(17, 24, 39, .06);
+    --dg-radius: 16px;
+    --dg-radius2: 14px;
+    --dg-ring: rgba(37, 99, 235, .18);
+    --dg-star: #ffb400;
+}
+
+.dg-create {
+    width: 1200px;
+    padding-top: 8px;
+    padding-bottom: 18px;
+    background: transparent;
+    margin: auto;
+}
+
+/* back link */
+.dg-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--dg-primary);
+    font-weight: 850;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: background .15s ease, transform .15s ease;
+}
+
+.dg-back:hover {
+    background: rgba(37, 99, 235, .08);
+}
+
+/* card */
+.dg-review-card {
+    background:
+        radial-gradient(1000px 400px at 30% -10%, rgba(37, 99, 235, .10), transparent 60%),
+        radial-gradient(900px 420px at 90% 0%, rgba(99, 102, 241, .10), transparent 60%),
+        var(--dg-surface);
+    border: 1px solid var(--dg-border);
+    border-radius: var(--dg-radius);
+    padding: 18px;
+    box-shadow: var(--dg-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.dg-review-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .55), transparent 40%);
+}
+
+/* layout */
+.dg-product {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    position: relative;
+    z-index: 1;
+}
+
+.dg-product-thumb {
+    width: 104px;
+    height: 104px;
+    border-radius: var(--dg-radius2);
+    overflow: hidden;
+    flex: 0 0 auto;
+    background: linear-gradient(135deg, #f3f4f6, #eef2ff);
+    border: 1px solid rgba(17, 24, 39, .10);
+    box-shadow: var(--dg-shadow2);
+}
+
+.dg-product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.dg-product-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.dg-product-name {
+    margin: 0 0 6px;
+    font-weight: 900;
+    color: var(--dg-text);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+
+    /* gọn 2 dòng */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.dg-product-meta {
+    color: var(--dg-muted);
+    font-size: .95rem;
+    margin-bottom: 12px;
+}
+
+/* rating stars */
+.dg-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    /* hover đẹp */
+    justify-content: flex-start;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.dg-rating input {
+    display: none;
+}
+
+.dg-rating label {
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+    color: rgba(17, 24, 39, .18);
+    transition: transform .12s ease, color .12s ease, filter .12s ease;
+}
+
+.dg-rating label:hover {
+    transform: translateY(-1px) scale(1.06);
+    filter: drop-shadow(0 6px 10px rgba(255, 180, 0, .18));
+}
+
+.dg-rating input:checked~label,
+.dg-rating label:hover,
+.dg-rating label:hover~label {
+    color: var(--dg-star);
+}
+
+/* textarea */
+.dg-textarea {
+    border-radius: 14px;
+    border: 1px solid var(--dg-border2);
+    padding: 12px 12px;
+    resize: vertical;
+    min-height: 120px;
+    background: rgba(255, 255, 255, .9);
+    transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.dg-textarea:focus {
+    outline: none;
+    border-color: rgba(37, 99, 235, .45);
+    box-shadow: 0 0 0 5px var(--dg-ring);
+    background: #fff;
+}
+
+/* actions */
+.dg-actions {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.dg-file {
+    max-width: 340px;
+    border-radius: 12px;
+    border: 1px dashed black;
+    padding: 8px;
+}
+
+/* submit button */
+.dg-submit {
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-weight: 600;
+    border: none;
+    background-color: #ffb400;
+    transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+
+.dg-submit:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.02);
+}
+
+
+/* responsive */
+@media (max-width: 576px) {
+    .dg-review-card {
+        padding: 14px;
+    }
+
+    .dg-product {
+        flex-direction: column;
+    }
+
+    .dg-product-thumb {
+        width: 120px;
+        height: 120px;
+    }
+
+    .dg-file {
+        max-width: 100%;
+    }
+
+    .dg-submit {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* giảm motion nếu user bật */
+@media (prefers-reduced-motion: reduce) {
+
+    .dg-back,
+    .dg-card,
+    .dg-submit,
+    .dg-rating label {
+        transition: none !important;
+    }
+
+    .dg-back:hover,
+    .dg-submit:hover,
+    .dg-rating label:hover {
+        transform: none !important;
+    }
+}

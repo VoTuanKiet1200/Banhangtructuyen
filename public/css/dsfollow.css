@@ -1,0 +1,214 @@
+.dsfollow-page {
+    padding: 24px 16px;
+    background: #f6f8fb;
+    min-height: 80vh;
+}
+
+.dsfollow-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.dsfollow-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #edf1f5;
+}
+
+.dsfollow-title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.dsfollow-subtitle {
+    margin: 6px 0 0;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.dsfollow-count {
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    color: #065f46;
+    font-weight: 600;
+    border-radius: 999px;
+    font-size: 14px;
+}
+
+.dsfollow-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.dsfollow-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+    background: #fff;
+    border: 1px solid #eceff3;
+    border-radius: 18px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.dsfollow-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    border-color: #dbeafe;
+}
+
+.dsfollow-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.04), rgba(16, 185, 129, 0.03));
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+
+.dsfollow-card:hover::before {
+    opacity: 1;
+}
+
+.dsfollow-avatar-wrap {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+}
+
+.dsfollow-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f3f4f6;
+    background: #f9fafb;
+}
+
+.dsfollow-avatar-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.dsfollow-info {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    min-width: 0;
+}
+
+.dsfollow-shop-name {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #111827;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dsfollow-shop-desc {
+    margin: 0;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.dsfollow-arrow {
+    position: relative;
+    z-index: 1;
+    font-size: 22px;
+    color: #9ca3af;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.dsfollow-card:hover .dsfollow-arrow {
+    transform: translateX(4px);
+    color: #2563eb;
+}
+
+.dsfollow-pagination {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+}
+
+.dsfollow-empty {
+    text-align: center;
+    padding: 70px 20px;
+    background: #f9fafb;
+    border: 2px dashed #d1d5db;
+    border-radius: 20px;
+}
+
+.dsfollow-empty-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: #fee2e2;
+    color: #dc2626;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+}
+
+.dsfollow-empty h4 {
+    margin: 0 0 8px;
+    font-size: 22px;
+    color: #111827;
+}
+
+.dsfollow-empty p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .dsfollow-page {
+        padding: 16px 10px;
+    }
+
+    .dsfollow-container {
+        padding: 18px;
+        border-radius: 16px;
+    }
+
+    .dsfollow-title {
+        font-size: 22px;
+    }
+
+    .dsfollow-list {
+        grid-template-columns: 1fr;
+    }
+
+    .dsfollow-card {
+        padding: 14px;
+    }
+
+    .dsfollow-avatar {
+        width: 56px;
+        height: 56px;
+    }
+}

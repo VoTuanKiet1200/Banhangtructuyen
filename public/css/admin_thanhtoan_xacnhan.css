@@ -1,0 +1,363 @@
+/* ===== Tổng thể ===== */
+.notify-management {
+    width: 100%;
+    padding: 20px 24px;
+    box-sizing: border-box;
+}
+
+.notify-form-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e5e7eb;
+}
+
+.notify-block {
+    width: 100%;
+}
+
+.notify-block-title {
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.3;
+}
+
+/* ===== Alert ===== */
+.alert-box {
+    padding: 12px 16px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+.alert-success {
+    background: #ecfdf5;
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+.alert-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border-color: #fecaca;
+}
+
+/* ===== Form tìm kiếm ===== */
+.notify-row {
+    display: flex;
+    gap: 14px;
+    align-items: end;
+    flex-wrap: wrap;
+}
+
+.notify-field {
+    flex: 1 1 320px;
+    min-width: 220px;
+}
+
+.notify-field-small {
+    flex: 0 0 140px;
+    min-width: 120px;
+}
+
+.notify-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.notify-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background: #fff;
+    color: #0f172a;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.notify-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.notify-input::placeholder {
+    color: #94a3b8;
+}
+
+/* ===== Button ===== */
+.notify-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    padding: 0 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.notify-btn:hover {
+    transform: translateY(-1px);
+}
+
+.notify-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.notify-btn-primary {
+    background: #8be046;
+    color: #fff;
+}
+
+.notify-btn-primary:hover {
+    background: #7fcc40;
+}
+
+.notify-btn-secondary {
+    background: #0f172a;
+    color: #fff;
+}
+
+.notify-btn-secondary:hover {
+    background: #1e293b;
+}
+
+.notify-btn-delete {
+    background: #cf544f;
+    color: #fff;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+/* ===== Table ===== */
+.ttx-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.ttx-table {
+    width: 100%;
+    min-width: 1200px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.ttx-thead {
+    background: #f8fafc;
+}
+
+.ttx-th {
+    padding: 14px 12px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    background: #f8fafc;
+    z-index: 1;
+}
+
+.ttx-td {
+    padding: 14px 12px;
+    font-size: 14px;
+    color: #0f172a;
+    border-bottom: 1px solid #eef2f7;
+    vertical-align: middle;
+    background: #fff;
+}
+
+/* Hàng lẻ */
+.ttx-table tbody tr:nth-child(odd) .ttx-td {
+    background: #ffffff;
+}
+
+/* Hàng chẵn */
+.ttx-table tbody tr:nth-child(even) .ttx-td {
+    background: #f8fafc;
+}
+
+/* Hover vẫn nổi màu riêng */
+.ttx-table tbody tr:hover .ttx-td {
+    background: #eef6ff;
+}
+
+.ttx-table tbody tr:hover .ttx-td {
+    background: #f8fbff;
+}
+
+.ttx-th-right,
+.ttx-td-right {
+    text-align: right;
+}
+
+/* ===== Badge trạng thái nhẹ ===== */
+.ttx-td:nth-child(8),
+.ttx-td:nth-child(9) {
+    font-weight: 600;
+}
+
+/* ===== Pagination Laravel ===== */
+nav[role="navigation"] {
+    margin-top: 18px;
+}
+
+nav[role="navigation"]>div:first-child {
+    display: none;
+}
+
+nav[role="navigation"] svg {
+    width: 18px;
+    height: 18px;
+}
+
+nav[role="navigation"] .relative.z-0.inline-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav[role="navigation"] span,
+nav[role="navigation"] a {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 10px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dbeafe !important;
+    background: #fff;
+    color: #1e3a8a !important;
+    text-decoration: none;
+    box-shadow: none !important;
+}
+
+nav[role="navigation"] span[aria-current="page"]>span,
+nav[role="navigation"] span.relative.inline-flex.items-center {
+    background: #2563eb !important;
+    color: #fff !important;
+    border-color: #2563eb !important;
+}
+
+nav[role="navigation"] a:hover {
+    background: #eff6ff;
+    border-color: #93c5fd !important;
+}
+
+/* ===== Nút trong bảng ===== */
+.ttx-td form {
+    margin: 0;
+}
+
+.ttx-td .notify-btn {
+    min-width: 110px;
+    height: 38px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.pagination-wrapper {
+    margin-top: 14px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.pagination {
+    margin-bottom: 0;
+}
+
+.page-item .page-link {
+    font-size: 13px;
+    border-radius: 999px !important;
+    margin: 0 2px;
+}
+
+.ttx-qr-img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 4px;
+    background: #fff;
+}
+
+.text-muted {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+    .notify-management {
+        padding: 16px;
+    }
+
+    .notify-form-card {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .notify-block-title {
+        font-size: 20px;
+    }
+
+    .notify-field,
+    .notify-field-small {
+        flex: 1 1 100%;
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .notify-management {
+        padding: 12px;
+    }
+
+    .notify-form-card {
+        padding: 14px;
+    }
+
+    .notify-block-title {
+        font-size: 18px;
+    }
+
+    .ttx-th,
+    .ttx-td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    .notify-input,
+    .notify-btn {
+        height: 42px;
+    }
+}
